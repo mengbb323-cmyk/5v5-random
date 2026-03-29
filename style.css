@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* --- 使用你提供的文件名 --- */
+    background-image: url('./background.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'PingFang SC', sans-serif;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.7); /* 降低一点点不透明度，让背景更透 */
+    backdrop-filter: blur(12px); /* 磨砂玻璃效果 */
+    padding: 20px;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #4b0082;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* 2x5 名字网格布局 */
+.name-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.name-grid input {
+    padding: 12px;
+    border: 2px solid #e0b0ff;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    outline: none;
+    text-align: center;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.name-grid input:focus {
+    border-color: #8a2be2;
+    transform: scale(1.05); /* 选中的时候稍微放大一点 */
+}
+
+/* 紫色精美按键 */
+.btn-primary {
+    background: linear-gradient(45deg, #9370db, #8a2be2);
+    color: white;
+    border: none;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.4);
+}
+
+.btn-primary:active {
+    transform: scale(0.96);
+}
+
+.result-container {
+    margin-top: 20px;
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.team-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+    border-left: 6px solid #8a2be2;
+}
+
+.team-card.team-b {
+    border-left-color: #ba55d3;
+}
+
+.team-header {
+    font-weight: bold;
+    color: #4b0082;
+    margin-bottom: 5px;
+}
+
+.player-names {
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#error {
+    color: #ff0000;
+    font-size: 13px;
+    margin-bottom: 10px;
+}

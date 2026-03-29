@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5V5 随机分组器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>5V5 随机分组</h1>
+        
+        <div class="name-grid" id="inputGrid">
+            </div>
+        
+        <div id="error"></div>
+        <button class="btn-primary" onclick="splitTeams()">立即分组</button>
+
+        <div class="result-container" id="resultBox">
+            <div class="team-card">
+                <div class="team-header">🟣 A 组 (Team A)</div>
+                <div class="player-names" id="teamA"></div>
+            </div>
+            <div class="team-card team-b">
+                <div class="team-header">✨ B 组 (Team B)</div>
+                <div class="player-names" id="teamB"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
